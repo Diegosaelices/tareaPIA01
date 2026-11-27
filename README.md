@@ -1,2 +1,4 @@
-# tareaPIA01
-Tarea 1 del módulo programación de inteligencia artificial
+Tarea de **Programación de Inteligencia Artificial** sobre GitHub.
+
+## Contenido
+- `hola_mundo.py`: programa "Hola Mundo" en pyton.
